@@ -2,6 +2,10 @@
 
 A modern, interactive web application for tracking and visualizing your fitness workouts on an interactive map. Log your running and cycling activities, save them locally in your browser, and see all your workouts on a beautiful map interface.
 
+## 🚀 Live Demo
+
+**[Launch Mapty App](https://map-my-workouts.netlify.app/)** — https://map-my-workouts.netlify.app/
+
 ## ✨ Features
 
 - **📍 Interactive Map Integration**: Uses Leaflet.js to display an interactive map with your current location
